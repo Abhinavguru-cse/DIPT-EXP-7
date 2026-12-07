@@ -101,10 +101,13 @@ plt.show()
 
 
 **Canny edge detector**
+
+
 <img width="397" height="592" alt="image" src="https://github.com/user-attachments/assets/b60fe1e2-c1f1-44bc-bcc8-0f6b5e4dace5" />
 
+
 **Hough transform**
-<img width="435" height="607" alt="image" src="https://github.com/user-attachments/assets/ae22cf71-8a28-4931-92d3-ba2f7f621803" />
+
 
 
 <img width="373" height="495" alt="image" src="https://github.com/user-attachments/assets/ea1ea0e0-488b-495d-97cc-e85c5f8ab101" />
